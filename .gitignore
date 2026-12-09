@@ -13,3 +13,6 @@ hemtt.exe
 
 # steamcmd item file for the DEV Workshop page (has a local path)
 workshop/dev/item.vdf
+
+# tools\autotest.ps1 -Suite: the suites of one run, deleted after it
+/.hemtt/missions/*/suites.txt
