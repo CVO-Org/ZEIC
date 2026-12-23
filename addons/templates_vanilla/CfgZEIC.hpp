@@ -34385,6 +34385,27 @@ class CfgZEIC {
                     {"Land_Bandage_F", {1.61182, 4.19043, -1.77206}, 311}
                 };
             };
+            class vanilla_5 {
+                objects[] = {
+                    {"Land_BagFence_End_F", {-2.537, -7.419, -2.713}, 180},
+                    {"Land_BagFence_Long_F", {-4.533, -3.608, -2.656}, 90},
+                    {"Land_BagFence_Long_F", {-6.626, -6.056, -3.282}, 270},
+                    {"Land_BagFence_Long_F", {-4.545, -0.705, -2.663}, 90},
+                    {"Land_BagFence_Short_F", {-2.999, -7.354, -1.950}, 180},
+                    {"Land_BagFence_Short_F", {-5.640, -7.381, -2.458}, 180},
+                    {"Land_BagFence_Short_F", {3.480, -1.084, 0.818}, 0},
+                    {"Land_BagFence_Short_F", {6.098, 6.918, -3.106}, 0},
+                    {"Land_BagFence_Short_F", {2.134, 1.058, 0.771}, 180},
+                    {"Land_BagFence_Short_F", {2.819, -0.082, 0.778}, 90},
+                    {"Land_BagFence_Short_F", {-5.768, -7.343, -3.236}, 180},
+                    {"Land_BagFence_Short_F", {-3.457, -7.414, -2.688}, 0},
+                    {"Land_Shoot_House_Wall_Stand_F", {-4.623, 0.596, 1.584}, 90},
+                    {"Land_Shoot_House_Wall_Stand_F", {0.164, -7.240, 1.444}, 0},
+                    {"Land_Shoot_House_Wall_Stand_F", {4.911, -1.864, 1.584}, 90},
+                    {"Land_Shoot_House_Wall_Stand_F", {2.785, -7.239, -2.151}, 0},
+                    {"Land_Shoot_House_Wall_Stand_F", {-1.819, -0.611, -2.029}, 90}
+                };
+            };
         };
         class Land_u_House_Big_02_V1_F {
             class vanilla_1 {
