@@ -34493,7 +34493,7 @@ class CfgZEIC {
                     {"Land_BagFence_Short_F", {-5.768, -7.343, -3.236}, 180},
                     {"Land_BagFence_Short_F", {-3.457, -7.414, -2.688}, 0},
                     {"Land_Shoot_House_Wall_Stand_F", {-4.623, 0.596, 1.584}, 90},
-                    {"Land_Shoot_House_Wall_Stand_F", {0.164, -7.240, 1.444}, 0},
+                    {"Land_Shoot_House_Wall_Stand_F", {0.164, -7.303, 1.444}, 0},
                     {"Land_Shoot_House_Wall_Stand_F", {4.911, -1.864, 1.584}, 90},
                     {"Land_Shoot_House_Wall_Stand_F", {2.785, -7.239, -2.151}, 0},
                     {"Land_Shoot_House_Wall_Stand_F", {-1.819, -0.611, -2.029}, 90}
