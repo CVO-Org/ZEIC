@@ -105,7 +105,8 @@ class Land_i_House_Big_02_V2_F: Land_i_House_Big_02_V1_F {};
 class Land_i_House_Big_02_V3_F: Land_i_House_Big_02_V1_F {};
 ```
 
-The child gets all parent templates and can still add its own.
+The child gets all parent templates and can still add its own. A child template with the name of a
+parent template **replaces** it for that child, so use a number that is free in the whole family.
 
 ## 3. Template addons (one per dependency)
 
